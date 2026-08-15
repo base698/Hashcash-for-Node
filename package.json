@@ -1,6 +1,7 @@
 {
   "name": "hashcash",
   "version": "0.5.1",
+  "license": "MIT",
   "description": "HashCash protocol for Node",
   "author": [
     "Justin Thomas <justin.thomas1@gmail.com>"
